@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pro-Trim — Auto &amp; Marine Upholstery Specialists · Hamilton &amp; Waikato</title>
+<meta name="description" content="Pro-Trim Ltd — automotive & marine upholstery specialists in Rukuhia, near Hamilton Airport. 25+ years of craftsmanship: boat seats, bimini tops, car seat restoration & custom trimming across the Waikato. Get a free quote.">
+<meta name="theme-color" content="#0d0d0d">
+<meta property="og:title" content="Pro-Trim — Auto & Marine Upholstery Specialists, Waikato">
+<meta property="og:description" content="25+ years of craftsmanship in car & marine upholstery. Hamilton & Waikato. Get a free quote.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%230d0d0d'/%3E%3Ctext x='16' y='22' font-family='Arial Black,Arial' font-style='italic' font-size='15' font-weight='900' fill='%23f5b800' text-anchor='middle'%3EPT%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#0d0d0d; --black-2:#141414; --panel:#1a1a1a; --panel-2:#202020;
+  --gold:#f5b800; --gold-2:#e8a800; --gold-deep:#b88600; --gold-soft:#ffe08a;
+  --white:#f4f4f3; --grey:#b9bdc2; --muted:#878d94; --line:rgba(245,184,0,.16); --line-2:rgba(255,255,255,.08);
+  --anton:'Anton',Impact,sans-serif;
+  --head:'Oswald',-apple-system,sans-serif;
+  --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  --shadow:0 30px 70px rgba(0,0,0,.55);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--black);color:var(--grey);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:var(--head);color:var(--white);font-weight:600;line-height:1.05;letter-spacing:.005em}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 24px}
+section{position:relative}
+.section{padding:clamp(68px,9vw,116px) 0}
+.eyebrow{font-family:var(--head);text-transform:uppercase;letter-spacing:.3em;font-size:.76rem;font-weight:600;color:var(--gold);display:flex;align-items:center;gap:.8em;margin-bottom:1.1em}
+.eyebrow::before{content:"";width:30px;height:2px;background:var(--gold)}
+.eyebrow.center{justify-content:center}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;font-family:var(--head);text-transform:uppercase;letter-spacing:.08em;
+  font-weight:600;font-size:.95rem;padding:1em 1.9em;border-radius:3px;cursor:pointer;border:2px solid transparent;
+  transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,background .25s,color .25s,border-color .25s}
+.btn svg{width:1.1em;height:1.1em}
+.btn-gold{background:var(--gold);color:#1a1300;box-shadow:0 10px 28px rgba(245,184,0,.28)}
+.btn-gold:hover{background:var(--gold-soft);transform:translateY(-3px);box-shadow:0 16px 38px rgba(245,184,0,.42)}
+.btn-line{background:transparent;color:var(--white);border-color:rgba(255,255,255,.28)}
+.btn-line:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-3px)}
+
+/* ---------- header ---------- */
+header{position:fixed;inset:0 0 auto 0;z-index:80;padding:18px 0;transition:background .35s,box-shadow .35s,padding .35s}
+header.scrolled{background:rgba(13,13,13,.94);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line),0 12px 30px rgba(0,0,0,.4);padding:11px 0}
+.nav{display:flex;align-items:center;gap:18px}
+.logo-mini{line-height:.9}
+.logo-mini .pt{font-family:var(--anton);font-style:italic;font-size:1.5rem;color:var(--gold);letter-spacing:.01em}
+.logo-mini .sub{display:block;font-family:var(--head);font-size:.5rem;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);margin-top:2px}
+.nav .spacer{flex:1}
+.nav-links{display:none;gap:28px;font-family:var(--head);text-transform:uppercase;letter-spacing:.1em;font-size:.82rem;color:var(--grey)}
+.nav-links a:hover{color:var(--gold)}
+@media(min-width:920px){.nav-links{display:flex}}
+.nav .phone{display:none;align-items:center;gap:.5em;font-family:var(--head);font-weight:500;letter-spacing:.04em;color:var(--white)}
+.nav .phone svg{width:1em;height:1em;color:var(--gold)}
+@media(min-width:680px){.nav .phone{display:inline-flex}}
+
+/* ---------- hero ---------- */
+.hero{min-height:100svh;display:flex;align-items:center;padding:130px 0 80px;overflow:hidden;
+  background:radial-gradient(120% 80% at 80% -10%,rgba(245,184,0,.13),transparent 50%),linear-gradient(180deg,#0a0a0a,#0d0d0d 50%,#101010)}
+.hero-bg{position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:cover;opacity:.22;filter:grayscale(.25) contrast(1.08)}
+.hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,#0a0a0a 8%,rgba(10,10,10,.74) 52%,rgba(10,10,10,.42) 100%)}
+.hero .wrap{position:relative;z-index:2}
+.hero-inner{max-width:780px}
+/* logo treatment */
+.logo-hero{display:inline-block;position:relative;margin-bottom:8px}
+.logo-hero .band{display:inline-block;background:linear-gradient(180deg,var(--gold-soft),var(--gold) 45%,var(--gold-deep));
+  padding:.08em .5em .14em;border-radius:5px;transform:skewX(-8deg);box-shadow:0 10px 30px rgba(245,184,0,.3)}
+.logo-hero .pt{font-family:var(--anton);font-style:italic;font-size:clamp(2.8rem,11vw,6rem);color:#171100;letter-spacing:.01em;display:inline-block;transform:skewX(0)}
+.logo-hero .sub{font-family:var(--head);text-transform:uppercase;letter-spacing:.42em;font-size:clamp(.62rem,2vw,.95rem);color:var(--gold);margin-top:.8em;padding-left:.42em}
+.hero h1{font-size:clamp(2rem,5.4vw,3.5rem);text-transform:uppercase;margin-top:.7em;max-width:16ch;color:#fff}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero .sub-line{font-size:clamp(1rem,2.3vw,1.18rem);color:var(--grey);margin-top:1em;max-width:44ch}
+.trust-line{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:1.6em;font-family:var(--head);text-transform:uppercase;letter-spacing:.08em;font-size:.84rem;color:var(--white)}
+.trust-line span{display:inline-flex;align-items:center;gap:.5em}
+.trust-line .st{color:var(--gold)}
+.hero-cta{margin-top:2.1em;display:flex;gap:14px;flex-wrap:wrap}
+
+/* entrance */
+.fade{opacity:0;transform:translateY(22px)}
+.go .fade{animation:fadeUp .9s cubic-bezier(.2,.8,.2,1) forwards}
+.go .logo-hero{animation:slideGold 1s cubic-bezier(.2,.9,.3,1) forwards;opacity:0}
+@keyframes slideGold{0%{opacity:0;transform:translateX(-26px) skewX(-2deg)}100%{opacity:1;transform:none}}
+.go .d1{animation-delay:.35s}.go .d2{animation-delay:.5s}.go .d3{animation-delay:.65s}.go .d4{animation-delay:.8s}
+@keyframes fadeUp{to{opacity:1;transform:none}}
+
+/* gold divider line */
+.gold-rule{height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);position:relative;overflow:hidden}
+.gold-rule::after{content:"";position:absolute;top:0;left:-30%;width:30%;height:100%;background:linear-gradient(90deg,transparent,#fff8,transparent);animation:shine 4.5s linear infinite}
+@keyframes shine{to{left:130%}}
+
+/* ---------- reveal ---------- */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.r2{transition-delay:.1s}.r3{transition-delay:.2s}.r4{transition-delay:.3s}
+
+/* ---------- section heads ---------- */
+.sec-head{max-width:660px;margin-bottom:clamp(38px,5vw,58px)}
+.sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.sec-head h2{font-size:clamp(2rem,5.5vw,3.3rem);text-transform:uppercase}
+.sec-head h2 em{font-style:normal;color:var(--gold)}
+.sec-head p{font-size:1.1rem;margin-top:.6em;color:var(--grey)}
+
+/* ---------- services ---------- */
+.services{background:var(--black-2)}
+.svc-grid{display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:720px){.svc-grid{grid-template-columns:repeat(3,1fr)}}
+.svc{position:relative;background:linear-gradient(180deg,#181818,#121212);border:1px solid var(--line-2);border-radius:8px;padding:34px 30px;overflow:hidden;
+  transition:transform .35s cubic-bezier(.2,.8,.2,1),border-color .35s,box-shadow .35s}
+.svc::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .4s}
+.svc:hover{transform:translateY(-7px);border-color:var(--line);box-shadow:0 26px 54px rgba(0,0,0,.5)}
+.svc:hover::before{transform:scaleX(1)}
+.svc .ic{width:54px;height:54px;border-radius:8px;background:rgba(245,184,0,.1);border:1px solid var(--line);display:grid;place-items:center;margin-bottom:20px}
+.svc .ic svg{width:28px;height:28px;stroke:var(--gold);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font-size:1.45rem;text-transform:uppercase}
+.svc .tag{font-family:var(--head);text-transform:uppercase;letter-spacing:.12em;font-size:.66rem;color:var(--gold);margin:.2em 0 .8em}
+.svc p{font-size:.97rem;color:var(--grey)}
+.svc ul{list-style:none;margin-top:1em;display:flex;flex-direction:column;gap:.5em}
+.svc ul li{position:relative;padding-left:1.3em;font-size:.92rem;color:var(--grey)}
+.svc ul li::before{content:"";position:absolute;left:0;top:.55em;width:7px;height:7px;background:var(--gold);transform:rotate(45deg)}
+
+/* ---------- work / gallery ---------- */
+.work{background:var(--black)}
+/* before/after slider */
+.ba{position:relative;border-radius:10px;overflow:hidden;aspect-ratio:16/10;box-shadow:var(--shadow);border:1px solid var(--line-2);user-select:none;margin-bottom:18px}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba .after-wrap{position:absolute;inset:0;width:50%;overflow:hidden;border-right:3px solid var(--gold)}
+.ba .after-wrap img{width:100vw;max-width:none}
+.ba .lbl{position:absolute;bottom:14px;font-family:var(--head);text-transform:uppercase;letter-spacing:.12em;font-size:.72rem;color:#fff;background:rgba(13,13,13,.72);padding:.4em .8em;border-radius:3px;z-index:3}
+.ba .lbl.b{left:14px}.ba .lbl.a{right:14px;color:var(--gold)}
+.ba .handle{position:absolute;top:0;bottom:0;left:50%;width:44px;transform:translateX(-50%);z-index:4;cursor:ew-resize;display:grid;place-items:center}
+.ba .handle .knob{width:44px;height:44px;border-radius:50%;background:var(--gold);display:grid;place-items:center;box-shadow:0 4px 16px rgba(0,0,0,.5);color:#1a1300;font-weight:700}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:5;margin:0}
+.ba .hint{position:absolute;top:14px;left:50%;transform:translateX(-50%);font-family:var(--head);text-transform:uppercase;letter-spacing:.14em;font-size:.64rem;color:var(--gold);background:rgba(13,13,13,.7);padding:.35em .8em;border-radius:3px;z-index:3}
+
+.tiles{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+@media(min-width:760px){.tiles{grid-template-columns:repeat(4,1fr)}}
+.tile{position:relative;overflow:hidden;border-radius:8px;aspect-ratio:1;background:#161616;border:1px solid var(--line-2)}
+.tile.wide{grid-column:span 2;aspect-ratio:2}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1);filter:grayscale(.15)}
+.tile:hover img{transform:scale(1.08);filter:none}
+.tile::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 0 var(--gold);transition:box-shadow .35s;pointer-events:none}
+.tile:hover::after{box-shadow:inset 0 0 0 3px var(--gold)}
+.tile .cap{position:absolute;inset:auto 0 0 0;padding:22px 14px 12px;z-index:2;background:linear-gradient(transparent,rgba(8,8,8,.9));
+  font-family:var(--head);text-transform:uppercase;letter-spacing:.08em;font-size:.82rem;color:#fff}
+.tile.noimg img{display:none}
+.tile.noimg::after{content:attr(data-ph);position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:12px;
+  font-family:var(--head);text-transform:uppercase;letter-spacing:.1em;font-size:.74rem;color:var(--muted);box-shadow:none;background:repeating-linear-gradient(45deg,#161616 0 10px,#121212 10px 20px)}
+
+/* ---------- about ---------- */
+.about{background:var(--black-2);overflow:hidden}
+.about-grid{display:grid;gap:clamp(36px,5vw,64px);grid-template-columns:1fr;align-items:center}
+@media(min-width:920px){.about-grid{grid-template-columns:.95fr 1.05fr}}
+.about h2{font-size:clamp(2rem,5vw,3rem);text-transform:uppercase;margin:.15em 0 .5em}
+.about h2 em{font-style:normal;color:var(--gold)}
+.about p{color:var(--grey);margin-bottom:1.1em;font-size:1.06rem}
+.about p .hl{color:var(--white);font-weight:600}
+.about-stats{display:flex;gap:30px;flex-wrap:wrap;margin-top:1.8em;padding-top:1.8em;border-top:1px solid var(--line-2)}
+.about-stats .n{font-family:var(--anton);font-size:2.3rem;color:var(--gold);line-height:1}
+.about-stats .l{font-family:var(--head);text-transform:uppercase;letter-spacing:.12em;font-size:.66rem;color:var(--muted);margin-top:.4em}
+.about-photo{position:relative;border-radius:10px;overflow:hidden;aspect-ratio:4/5;box-shadow:var(--shadow);background:#161616}
+.about-photo img{width:100%;height:100%;object-fit:cover}
+.about-photo .edge{position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--gold)}
+.about-photo.noimg img{display:none}
+.about-photo.noimg::after{content:"Wayne at work";position:absolute;inset:0;display:grid;place-items:center;font-family:var(--head);text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;color:var(--muted);background:repeating-linear-gradient(45deg,#161616 0 12px,#121212 12px 24px)}
+
+/* ---------- reviews ---------- */
+.reviews{background:var(--black);text-align:center}
+.badges{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-bottom:2.6em}
+.badge{display:inline-flex;align-items:center;gap:.6em;border:1px solid var(--line);border-radius:50px;padding:.7em 1.4em;background:rgba(245,184,0,.05);
+  font-family:var(--head);text-transform:uppercase;letter-spacing:.1em;font-size:.8rem;color:var(--white)}
+.badge .g{color:var(--gold);font-weight:700}
+.quote{max-width:760px;margin:0 auto}
+.quote .stars{color:var(--gold);font-size:1.6rem;letter-spacing:.14em}
+.quote p{font-family:var(--head);font-weight:500;font-size:clamp(1.5rem,4vw,2.3rem);color:#fff;line-height:1.25;margin:.5em 0 .6em;text-transform:uppercase}
+.quote .by{font-family:var(--head);text-transform:uppercase;letter-spacing:.16em;font-size:.82rem;color:var(--gold)}
+
+/* ---------- contact ---------- */
+.contact{background:var(--black-2);position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 80% 0,rgba(245,184,0,.1),transparent 60%);pointer-events:none}
+.contact .wrap{position:relative}
+.contact-grid{display:grid;gap:clamp(34px,4vw,54px);grid-template-columns:1fr;margin-top:clamp(30px,4vw,46px)}
+@media(min-width:900px){.contact-grid{grid-template-columns:1fr 1fr}}
+.qform{background:linear-gradient(180deg,#181818,#121212);border:1px solid var(--line-2);border-radius:10px;padding:30px 28px}
+.qform h3{font-size:1.5rem;text-transform:uppercase;margin-bottom:.2em}
+.qform .lead{font-size:.94rem;color:var(--muted);margin-bottom:1.3em}
+.field{margin-bottom:14px}
+.field label{display:block;font-family:var(--head);text-transform:uppercase;letter-spacing:.1em;font-size:.68rem;color:var(--gold);margin-bottom:6px}
+.field input,.field textarea,.field select{width:100%;background:#0d0d0d;border:1px solid var(--line-2);border-radius:5px;color:var(--white);font:inherit;font-size:.96rem;padding:11px 13px;transition:border-color .2s}
+.field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--gold)}
+.field textarea{resize:vertical;min-height:74px}
+.qform .btn-gold{width:100%;margin-top:6px}
+.qform .alt{text-align:center;font-size:.84rem;color:var(--muted);margin-top:12px}
+.qform .alt a{color:var(--gold)}
+.cinfo .crow{display:flex;gap:16px;align-items:flex-start;padding:18px 0;border-bottom:1px solid var(--line-2)}
+.cinfo .crow:last-of-type{border-bottom:none}
+.cinfo .ic{flex:0 0 44px;width:44px;height:44px;border-radius:8px;background:rgba(245,184,0,.1);border:1px solid var(--line);display:grid;place-items:center}
+.cinfo .ic svg{width:21px;height:21px;stroke:var(--gold);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.cinfo .lbl{font-family:var(--head);text-transform:uppercase;letter-spacing:.14em;font-size:.7rem;color:var(--muted)}
+.cinfo .val{font-size:1.08rem;color:var(--white);margin-top:2px}
+.cinfo .val.sm{font-size:.98rem}
+.cinfo a.val:hover{color:var(--gold)}
+.cinfo .sub{color:var(--muted);font-size:.85rem;margin-top:2px}
+.cinfo .socials{display:flex;gap:11px;margin-top:20px}
+.cinfo .socials a{width:46px;height:46px;border-radius:8px;border:1px solid var(--line-2);display:grid;place-items:center;transition:.3s}
+.cinfo .socials a:hover{border-color:var(--gold);background:rgba(245,184,0,.1);transform:translateY(-3px)}
+.cinfo .socials svg{width:21px;height:21px;fill:var(--grey)}
+.cinfo .socials a:hover svg{fill:var(--gold)}
+.map{border-radius:10px;overflow:hidden;margin-top:22px;border:1px solid var(--line-2)}
+.map iframe{width:100%;height:240px;border:0;display:block;filter:grayscale(.4) invert(.9) contrast(.85)}
+
+/* ---------- footer ---------- */
+footer{background:#080808;padding:46px 0 110px;text-align:center;border-top:1px solid var(--line)}
+@media(min-width:760px){footer{padding-bottom:46px}}
+footer .pt{font-family:var(--anton);font-style:italic;font-size:1.8rem;color:var(--gold)}
+footer p{color:var(--muted);font-size:.86rem;margin-top:10px}
+footer .frow{color:var(--grey);font-size:.92rem;margin-top:6px}
+footer .frow a:hover{color:var(--gold)}
+
+/* ---------- sticky mobile ---------- */
+.sticky{position:fixed;inset:auto 0 0 0;z-index:75;padding:10px 14px env(safe-area-inset-bottom);background:rgba(13,13,13,.97);
+  backdrop-filter:blur(10px);border-top:1px solid var(--line);display:flex;gap:10px}
+.sticky .btn{flex:1}
+@media(min-width:760px){.sticky{display:none}}
+
+@media(prefers-reduced-motion:reduce){
+  *{animation-duration:.001ms!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
+  .reveal,.fade{opacity:1;transform:none}.logo-hero{opacity:1!important}.gold-rule::after,.hero-bg{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header id="top">
+  <div class="wrap nav">
+    <a href="#hero" class="logo-mini"><span class="pt">Pro-Trim</span><span class="sub">Auto &amp; Marine Upholstery</span></a>
+    <span class="spacer"></span>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#work">Our Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="tel:0272223129" class="phone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>027 222 3129</a>
+    <a href="#contact" class="btn btn-gold" style="padding:.7em 1.3em;font-size:.82rem">Free quote</a>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <img class="hero-bg" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=70" alt="" loading="eager" onerror="this.style.display='none'">
+  <div class="wrap">
+    <div class="hero-inner">
+      <div class="logo-hero">
+        <span class="band"><span class="pt">Pro-Trim</span></span>
+        <span class="sub">Auto &amp; Marine Upholstery</span>
+      </div>
+      <h1 class="fade d1">Auto &amp; marine upholstery, <em>done right</em></h1>
+      <p class="sub-line fade d2">Trusted Waikato specialists · 25+ years of craftsmanship in car &amp; marine trimming.</p>
+      <div class="trust-line fade d3">
+        <span><span class="st">★</span> 25+ Years Experience</span>
+        <span><span class="st">★</span> 5.0 Rated</span>
+        <span><span class="st">★</span> Hamilton &amp; Waikato</span>
+      </div>
+      <div class="hero-cta fade d4">
+        <a href="#contact" class="btn btn-gold">Get a free quote</a>
+        <a href="tel:0272223129" class="btn btn-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>
+          Call us
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="gold-rule" aria-hidden="true"></div>
+
+<!-- ============ SERVICES ============ -->
+<section class="section services" id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">What we do</span>
+      <h2>Specialist <em>upholstery</em>, on land &amp; water</h2>
+      <p>Three things, done properly — with the craftsmanship that comes from 25+ years behind the machine.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 16c0-4 3-7 9-7s9 3 9 7M3 16h18M3 16l-1 4h20l-1-4M8 9V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v3"/></svg></div>
+        <div class="tag">Our specialty</div>
+        <h3>Marine Upholstery</h3>
+        <p>Boats fitted out and refreshed to handle the water and look the part.</p>
+        <ul>
+          <li>Boat seats &amp; squabs</li>
+          <li>Cushions &amp; covers</li>
+          <li>Bimini tops &amp; canopies</li>
+          <li>Custom two-tone marine vinyl</li>
+        </ul>
+      </div>
+      <div class="svc reveal r2">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M5 13l1.5-4.5A2 2 0 0 1 8.4 7h7.2a2 2 0 0 1 1.9 1.5L19 13M5 13h14v4H5zM5 17v2M19 17v2M7 13v-2h10v2"/></svg></div>
+        <div class="tag">Cars &amp; vehicles</div>
+        <h3>Automotive Upholstery</h3>
+        <p>Worn, torn or tired interiors brought back to life — or trimmed to your spec.</p>
+        <ul>
+          <li>Seat re-trimming &amp; restoration</li>
+          <li>Interior repairs</li>
+          <li>Custom car trimming</li>
+          <li>Before/after seat work</li>
+        </ul>
+      </div>
+      <div class="svc reveal r3">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10M16.5 15.5l1.8 1.8 3.2-3.6"/></svg></div>
+        <div class="tag">Made to order</div>
+        <h3>Custom Work</h3>
+        <p>One-off jobs welcome — if it needs trimming, padding or covering, we'll sort it.</p>
+        <ul>
+          <li>Bench seats &amp; custom cushions</li>
+          <li>Two-tone marine vinyl</li>
+          <li>Bespoke vehicle &amp; boat trim</li>
+          <li>Repairs &amp; modifications</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OUR WORK ============ -->
+<section class="section work" id="work">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Our work</span>
+      <h2>The proof is in the <em>finish</em></h2>
+      <p>Drag the slider to see a worn seat transformed — the kind of before/after Pro-Trim is known for. Real job photos coming soon.</p>
+    </div>
+
+    <div class="ba reveal" id="ba">
+      <img class="before" src="https://images.unsplash.com/photo-1486006920555-c77dcf18193c?auto=format&fit=crop&w=1200&q=72" alt="Worn car seat before restoration">
+      <div class="after-wrap" id="baAfter">
+        <img src="https://images.unsplash.com/photo-1567808291548-fc3ee04dbcf0?auto=format&fit=crop&w=1200&q=72" alt="Restored car seat after Pro-Trim work">
+      </div>
+      <span class="lbl b">Before</span>
+      <span class="lbl a">After</span>
+      <span class="hint">◄ Drag ►</span>
+      <div class="handle" id="baHandle"><span class="knob">⇆</span></div>
+      <input type="range" min="0" max="100" value="50" id="baRange" aria-label="Before and after slider">
+    </div>
+
+    <div class="tiles">
+      <figure class="tile wide reveal" data-ph="Boat seats"><img src="https://images.unsplash.com/photo-1605281317010-fe5ffe798166?auto=format&fit=crop&w=900&q=72" alt="Marine boat seating" loading="lazy" onerror="this.closest('.tile').classList.add('noimg')"><div class="cap">Marine seating &amp; squabs</div></figure>
+      <figure class="tile reveal r2" data-ph="Car interior"><img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=600&q=72" alt="Restored car interior" loading="lazy" onerror="this.closest('.tile').classList.add('noimg')"><div class="cap">Auto interiors</div></figure>
+      <figure class="tile reveal r3" data-ph="Stitch detail"><img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=600&q=72" alt="Leather stitching detail" loading="lazy" onerror="this.closest('.tile').classList.add('noimg')"><div class="cap">Stitch &amp; finish</div></figure>
+      <figure class="tile reveal r2" data-ph="Boat covers"><img src="https://images.unsplash.com/photo-1518467166778-b88f373ffec7?auto=format&fit=crop&w=600&q=72" alt="Boat with bimini cover" loading="lazy" onerror="this.closest('.tile').classList.add('noimg')"><div class="cap">Bimini tops &amp; covers</div></figure>
+      <figure class="tile reveal r3" data-ph="Leather seats"><img src="https://images.unsplash.com/photo-1547744152-14d985cb937f?auto=format&fit=crop&w=600&q=72" alt="Leather seat upholstery" loading="lazy" onerror="this.closest('.tile').classList.add('noimg')"><div class="cap">Vinyl &amp; leather work</div></figure>
+      <figure class="tile wide reveal r4" data-ph="Workshop"><img src="https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=900&q=72" alt="Upholstery workshop" loading="lazy" onerror="this.closest('.tile').classList.add('noimg')"><div class="cap">In the Rukuhia workshop</div></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-photo reveal noimg" data-ph="Wayne at work"><span class="edge"></span><img src="" alt="" onerror="this.closest('.about-photo').classList.add('noimg')"></div>
+    <div>
+      <span class="eyebrow reveal">The craftsman</span>
+      <h2 class="reveal r2">25 years behind the machine — and it <em>shows</em></h2>
+      <p class="reveal r3">Pro-Trim is <span class="hl">Wayne Borrett</span> — a genuine craftsman who does the work himself. No faceless company, no shortcuts: just one experienced set of hands that's been trimming cars and boats for over <span class="hl">25 years</span>.</p>
+      <p class="reveal r3">Based in a workshop on Narrows Road in Rukuhia, just by Hamilton Airport, Wayne looks after customers right across the Waikato. He's especially strong on marine work — and the local reputation speaks for itself: people send their mates because the job comes back <span class="hl">mint</span>.</p>
+      <div class="about-stats reveal r3">
+        <div><div class="n">25+</div><div class="l">Years experience</div></div>
+        <div><div class="n">5.0★</div><div class="l">Customer rating</div></div>
+        <div><div class="n">Auto<br>+ Marine</div><div class="l">Specialist</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="gold-rule" aria-hidden="true"></div>
+
+<!-- ============ REVIEWS ============ -->
+<section class="section reviews" id="reviews">
+  <div class="wrap">
+    <div class="badges reveal">
+      <span class="badge"><span class="g">5.0 ★</span> Rated</span>
+      <span class="badge"><span class="g">25+</span> Years Experience</span>
+      <span class="badge">Trusted <span class="g">Waikato</span> Specialists</span>
+    </div>
+    <div class="quote reveal r2">
+      <div class="stars">★★★★★</div>
+      <p>“This guy does a mint job. 100% recommended.”</p>
+      <div class="by">— A happy Waikato customer</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section contact" id="contact">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Get in touch</span>
+      <h2>Get a <em>free quote</em></h2>
+      <p>Tell us about your car or boat and what you need — Wayne will get back to you with a no-obligation quote.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="qform reveal">
+        <h3>Request a quote</h3>
+        <p class="lead">Fill this in and hit send — it opens your email ready to go. Or just call/text, that works too.</p>
+        <div class="field"><label for="q-name">Your name</label><input id="q-name" type="text" placeholder="Name"></div>
+        <div class="field"><label for="q-phone">Phone</label><input id="q-phone" type="tel" placeholder="Mobile number"></div>
+        <div class="field"><label for="q-item">Car or boat</label><input id="q-item" type="text" placeholder="e.g. 2008 Hilux seats / 5m alloy boat"></div>
+        <div class="field"><label for="q-detail">What do you need?</label><textarea id="q-detail" placeholder="e.g. re-trim two front seats, new boat squabs in blue/grey…"></textarea></div>
+        <a class="btn btn-gold" id="q-send" href="#">Send my quote request</a>
+        <div class="alt">or call / text <a href="tel:0272223129">027 222 3129</a></div>
+      </div>
+      <div class="cinfo reveal r2">
+        <a class="crow" href="tel:0272223129">
+          <span class="ic"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></span>
+          <span><span class="lbl">Call or text</span><span class="val">027 222 3129</span></span>
+        </a>
+        <a class="crow" href="mailto:protrimltd@hotmail.com">
+          <span class="ic"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3z"/><path d="m3 7 9 6 9-6"/></svg></span>
+          <span><span class="lbl">Email</span><span class="val sm">protrimltd@hotmail.com</span></span>
+        </a>
+        <div class="crow">
+          <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+          <span><span class="lbl">Workshop</span><span class="val sm">73 Narrows Road, Rukuhia 3282</span><span class="sub">Near Hamilton Airport · serving Hamilton &amp; the Waikato</span></span>
+        </div>
+        <div class="crow">
+          <span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span>
+          <span><span class="lbl">Hours</span><span class="val sm">Opens 8:00am · weekdays</span><span class="sub">Closed evenings &amp; weekends — call to arrange</span></span>
+        </div>
+        <div class="socials">
+          <a href="https://www.facebook.com/ProTrim" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.55-1.5h1.65V3.6c-.29-.04-1.28-.13-2.43-.13-2.4 0-4.04 1.47-4.04 4.16v2.32H7.5V13h2.73v8h3.27Z"/></svg>
+          </a>
+        </div>
+        <div class="map">
+          <iframe title="Map to Pro-Trim, 73 Narrows Road Rukuhia" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=73%20Narrows%20Road,%20Rukuhia%203282,%20New%20Zealand&output=embed"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="pt">Pro-Trim</div>
+    <div class="frow">Auto &amp; Marine Upholstery · Rukuhia, Waikato · <a href="tel:0272223129">027 222 3129</a></div>
+    <div class="frow">73 Narrows Road, Rukuhia 3282 · <a href="https://www.facebook.com/ProTrim" target="_blank" rel="noopener">Facebook</a></div>
+    <p>© <span id="yr"></span> Pro-Trim Ltd · 25+ years of craftsmanship</p>
+  </div>
+</footer>
+
+<div class="sticky">
+  <a href="tel:0272223129" class="btn btn-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>Call</a>
+  <a href="#contact" class="btn btn-gold">Free quote</a>
+</div>
+
+<script>
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  addEventListener('load', () => window.scrollTo(0, 0));
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  requestAnimationFrame(() => document.body.classList.add('go'));
+
+  const header = document.getElementById('top');
+  const onScroll = () => header.classList.toggle('scrolled', scrollY > 16);
+  onScroll(); addEventListener('scroll', onScroll, { passive: true });
+
+  const io = new IntersectionObserver((es) => {
+    es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: .14, rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // before/after slider
+  (function(){
+    const range = document.getElementById('baRange');
+    const after = document.getElementById('baAfter');
+    const handle = document.getElementById('baHandle');
+    if (!range) return;
+    const set = (v) => { after.style.width = v + '%'; handle.style.left = v + '%'; };
+    range.addEventListener('input', () => set(range.value));
+    set(range.value);
+  })();
+
+  // quote "form" → opens email (no server / no form action)
+  document.getElementById('q-send').addEventListener('click', function(e){
+    e.preventDefault();
+    const g = (id) => (document.getElementById(id).value || '').trim();
+    const body =
+      'Name: ' + g('q-name') + '\n' +
+      'Phone: ' + g('q-phone') + '\n' +
+      'Car/boat: ' + g('q-item') + '\n\n' +
+      'What I need:\n' + g('q-detail') + '\n';
+    window.location.href = 'mailto:protrimltd@hotmail.com'
+      + '?subject=' + encodeURIComponent('Quote request — ' + (g('q-name') || 'website'))
+      + '&body=' + encodeURIComponent(body);
+  });
+</script>
+</body>
+</html>
